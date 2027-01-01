@@ -1,0 +1,5 @@
+version = 1.2.0
+file = 1.2.0/InteractableWorlds.exe
+size = 16537088
+sha256 = 2c62a0372197b120cbb674eae1956ca095e381716458645c8991561a79c1148d
+new = updates from inside the app
