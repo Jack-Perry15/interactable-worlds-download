@@ -1,5 +1,5 @@
-version = 1.2.0
-file = 1.2.0/InteractableWorlds.exe
-size = 16537088
-sha256 = 2c62a0372197b120cbb674eae1956ca095e381716458645c8991561a79c1148d
-new = updates from inside the app
+version = 2.0.0
+file = 2.0.0/InteractableWorlds.exe
+size = 27054080
+sha256 = 0bcae270809ed43f18412d05e95ea5a86ec69484a1526463c25c4457e8103b86
+new = 13 new worlds, and much less work for slower computers
